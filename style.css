@@ -1,0 +1,18 @@
+body {
+  margin: 0;
+  background: #FFF6F2;
+  color: #333333;
+  font: 16px/1.7 -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", Arial, sans-serif;
+}
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 32px 20px 64px;
+}
+h1 { font-size: 26px; margin: 24px 0 8px; }
+h2 { font-size: 19px; margin: 28px 0 8px; }
+h3 { font-size: 16px; margin: 20px 0 4px; }
+a { color: #E0662F; }
+.muted { color: #999999; }
+.nav { font-size: 14px; }
+hr { border: none; border-top: 1px solid #F0DDD4; margin: 48px 0; }
